@@ -1,0 +1,3 @@
+# No third-party dependencies. Pure Python standard library
+# (hashlib, hmac, secrets, argparse, unittest) + big-int arithmetic.
+# Requires Python 3.8+ (uses pow(x, -1, m) for modular inverse).
